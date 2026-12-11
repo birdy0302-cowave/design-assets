@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="324" height="324" viewBox="0 0 324 324" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 16">
+<circle id="Ellipse 4" cx="162" cy="162" r="162" fill="#ED456A"/>
+<mask id="mask0_0_48" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="324" height="324">
+<circle id="Ellipse 3" cx="162" cy="162" r="162" fill="#ED456A"/>
+</mask>
+<g mask="url(#mask0_0_48)">
+<path id="Polygon 1" d="M159.345 171.662L15.5218 35.1346L158.056 -26.639L159.345 171.662Z" fill="#4B71DB"/>
+<circle id="Ellipse 4_2" cx="162" cy="162" r="89.128" fill="white"/>
+</g>
+</g>
+</svg>

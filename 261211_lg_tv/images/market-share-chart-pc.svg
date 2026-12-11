@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="289" height="289" viewBox="0 0 289 289" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="market-share-chart">
+<circle id="Ellipse 4" cx="144.5" cy="144.5" r="144.5" fill="#ED456A"/>
+<mask id="mask0_0_47" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="289" height="289">
+<circle id="Ellipse 3" cx="144.5" cy="144.5" r="144.5" fill="#ED456A"/>
+</mask>
+<g mask="url(#mask0_0_47)">
+<path id="Polygon 1" d="M142.132 153.118L13.8451 31.3392L140.983 -23.7613L142.132 153.118Z" fill="#4B71DB"/>
+<circle id="Ellipse 4_2" cx="144.5" cy="144.5" r="79.5" fill="white"/>
+</g>
+</g>
+</svg>
